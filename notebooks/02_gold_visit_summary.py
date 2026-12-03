@@ -5,7 +5,8 @@
 
 # COMMAND ----------
 
-dbutils.widgets.text("catalog", "demo_catalog")
+# DBTITLE 1,Parameters
+dbutils.widgets.text("catalog", "serverless_stable_8pe9mt_catalog")
 dbutils.widgets.text("schema", "clinic_demo")
 catalog = dbutils.widgets.get("catalog")
 schema = dbutils.widgets.get("schema")
